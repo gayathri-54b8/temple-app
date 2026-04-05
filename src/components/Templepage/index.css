@@ -1,0 +1,89 @@
+.temple-container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.navbar{
+background:linear-gradient(90deg,#b22222,#d35400);
+color:white;
+padding:18px;
+font-size:22px;
+font-weight:bold;
+}
+
+.hero{
+width:100%;
+height:300px;
+background-image:url("https://upload.wikimedia.org/wikipedia/commons/6/6f/Srirangam_Ranganathaswamy_temple.jpg");
+background-size:cover;
+background-position:center;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.temple-layout{
+display:flex;
+gap:30px;
+}
+
+.main{
+flex:3;
+}
+
+@media(max-width:768px){
+
+.temple-layout{
+flex-direction:column;
+}
+
+.hero{
+height:200px;
+}
+
+}
+/* Navbar Layout */
+
+.navbar{
+background: linear-gradient(90deg,#b22222,#ff6a00);
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+/* Title */
+
+.title{
+font-size:36px;
+font-weight:bold;
+}
+
+/* Logout Button */
+
+.logout-btn{
+background:white;
+color:#b22222;
+border:none;
+padding:8px 18px;
+font-size:16px;
+font-weight:600;
+border-radius:8px;
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.logout-btn:hover{
+background:#ffe6e6;
+transform:scale(1.05);
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Active Click */
+
+.logout-btn:active{
+transform:scale(0.95);
+}

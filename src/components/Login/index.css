@@ -1,0 +1,85 @@
+body{
+margin:0;
+font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Full page background */
+
+.login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#b22222,#ff7f50);
+}
+
+/* Login card */
+
+.login-container{
+background:white;
+padding:40px;
+width:350px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* Title */
+
+.login-title{
+margin-bottom:25px;
+color:#b22222;
+font-size:28px;
+}
+
+/* Input fields */
+
+.login-container input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:6px;
+font-size:14px;
+}
+
+.login-container input:focus{
+outline:none;
+border-color:#b22222;
+box-shadow:0 0 6px rgba(178,34,34,0.4);
+}
+
+/* Button */
+
+.login-button{
+width:100%;
+padding:12px;
+background:#b22222;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-button:hover{
+background:#8e1b1b;
+}
+
+/* Signup link */
+
+.signup-link{
+margin-top:15px;
+font-size:14px;
+}
+
+.signup-link span{
+color:#b22222;
+cursor:pointer;
+font-weight:500;
+}
+
+.signup-link span:hover{
+text-decoration:underline;
+}
